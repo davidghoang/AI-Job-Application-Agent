@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Save Resume</h1>
+
+<div class="card">
+  <label>User Profile</label>
+  <select id="resume-user-id"></select>
+
+  <label>Version Name</label>
+  <input id="resume-version-name" type="text" placeholder="V1, Software Resume, Backend Resume" />
+
+  <label>Resume LaTeX Source</label>
+  <textarea id="resume-latex-source" placeholder="Paste your full LaTeX resume here"></textarea>
+
+  <button onclick="createResume()">Save Resume</button>
+</div>
+
+<pre id="resume-result" class="output"></pre>
+{% endblock %}

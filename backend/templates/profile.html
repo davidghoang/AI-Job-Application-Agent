@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Create Profile</h1>
+
+<div class="card">
+  <label>Full Name</label>
+  <input id="profile-full-name" type="text" />
+
+  <label>Email</label>
+  <input id="profile-email" type="email" />
+
+  <label>Phone</label>
+  <input id="profile-phone" type="text" />
+
+  <label>Location</label>
+  <input id="profile-location" type="text" />
+
+  <label>Professional Background</label>
+  <textarea id="profile-summary"></textarea>
+
+  <label>Skills (comma-separated)</label>
+  <textarea id="profile-skills"></textarea>
+
+  <label>Target Roles</label>
+  <input id="profile-target-roles" type="text" />
+
+  <label>Work Authorization</label>
+  <input id="profile-work-auth" type="text" />
+
+  <button onclick="createProfile()">Save Profile</button>
+</div>
+
+<pre id="profile-result" class="output"></pre>
+{% endblock %}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Agent App</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <nav class="nav">
+  <a href="/ui">Home</a>
+  <a href="/ui/profile">Profile</a>
+  <a href="/ui/resume">Resume</a>
+  <a href="/ui/job">Job Intake</a>
+  <a href="/ui/application">Application Workflow</a>
+</nav>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Save Job Posting</h1>
+
+<div class="card">
+  <label>User ID</label>
+  <input id="job-user-id" type="number" />
+
+  <label>Source Type</label>
+  <select id="job-source-type">
+    <option value="manual_text">manual_text</option>
+    <option value="url">url</option>
+  </select>
+
+  <label>Source URL</label>
+  <input id="job-source-url" type="text" />
+
+  <label>Raw Text</label>
+  <textarea id="job-raw-text"></textarea>
+
+  <button onclick="createJobPosting()">Save Job Posting</button>
+</div>
+
+<pre id="job-result" class="output"></pre>
+{% endblock %}

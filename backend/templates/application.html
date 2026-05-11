@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Application Workflow</h1>
+
+<div class="card">
+  <label>User Profile</label>
+  <select id="app-user-id"></select>
+
+  <label>Resume</label>
+  <select id="app-resume-id"></select>
+
+  <label>Job Posting</label>
+  <select id="app-job-id"></select>
+
+  <button onclick="scoreApplication()">1. Score Application</button>
+  <button onclick="tailorApplication()">2. Tailor Application</button>
+  <button onclick="generateResume()">3. Generate Resume</button>
+  <button onclick="generateCoverLetter()">4. Generate Cover Letter</button>
+  <button onclick="generateScreeningAnswers()">5. Generate Screening Answers</button>
+
+  <button onclick="runFullWorkflow()" class="secondary-button">
+    Run Full Workflow
+  </button>
+</div>
+
+<div class="card">
+  <label>Saved Applications</label>
+  <select id="saved-application-id"></select>
+
+  <button onclick="useSavedApplication()">Use Selected Application</button>
+
+  <label>Current Application ID</label>
+  <input id="workflow-application-id" type="number" />
+
+  <button onclick="loadApplicationPackage()">Load Package</button>
+</div>
+
+<div class="card">
+  <h2>Downloads</h2>
+
+  <button onclick="downloadResumeFile()">Download Tailored Resume .tex</button>
+  <button onclick="downloadCoverLetterFile()">Download Cover Letter .tex</button>
+  <button onclick="downloadScreeningAnswersFile()">Download Screening Answers .json</button>
+  <button onclick="downloadPackageFile()">Download Full Package .json</button>
+</div>
+
+<pre id="application-result" class="output"></pre>
+{% endblock %}
